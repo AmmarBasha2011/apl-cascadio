@@ -1,20 +1,20 @@
 {
-  "name": "cascadio",
-  "package": "cascadio",
-  "version": "1.0.0",
-  "title": "مكتبة cascadio — مكتبة cascadio للغة APL للغة APL",
-  "description": "مكتبة cascadio للغة APL. كلمات عربية للغة APL تلف حزمة cascadio.",
-  "entry": "cascadio_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cascadio"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cascadio"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cascadio"
+ "name": "cascadio",
+ "package": "cascadio",
+ "version": "1.0.0",
+ "title": "مكتبة cascadio للغة APL",
+ "description": "مكتبة cascadio للغة APL. كلمات عربية للغة APL تلف حزمة cascadio.",
+ "entry": "cascadio_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cascadio"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cascadio"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cascadio"
 }
